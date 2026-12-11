@@ -6,7 +6,7 @@ An unofficial web app for finding care and comparing the distribution of facilit
 
 ## Find facilities
 
-<img src="docs/images/finder.webp" alt="Desktop view showing Shibata on the map and its facility list" width="840">
+<img src="docs/images/eva-finder-desktop.webp" alt="Desktop view showing Shibata on the map and its facility list" width="840">
 
 - Choose Shibata, another municipality, or the whole prefecture.
 - Browse hospitals, clinics, dental clinics, and pharmacies. Search by facility name, address, or medical department.
@@ -15,7 +15,7 @@ An unofficial web app for finding care and comparing the distribution of facilit
 
 ## Compare municipalities
 
-<img src="docs/images/compare.webp" alt="Mobile comparison showing Shibata and prefecture-wide facility totals per 10,000 residents" width="310">
+<img src="docs/images/eva-compare-mobile.webp" alt="Mobile comparison showing Shibata and prefecture-wide facility totals per 10,000 residents" width="310">
 
 Switch between raw facility counts and **facilities per 10,000 residents**. Select a municipality in the chart to open its map. Facilities without coordinates are included in the list and counts, but have no map pin. These are not measures of quality, appointment availability, or travel time. A single facility can significantly change the figure for a sparsely populated municipality.
 
