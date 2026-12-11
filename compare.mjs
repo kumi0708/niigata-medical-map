@@ -88,11 +88,13 @@ export function mountComparison(container, catalog, {openMunicipality} = {}) {
       ['県全体', format(inRate ? overall : total)],
       ['比較対象', `${integer.format(rows.length)}市町村`],
     ];
+    summary.dataset.metric = metric;
     summary.replaceChildren(...summaryRows.map(([label, value]) => {
       const block = el('div', 'compare-stat');
       block.append(el('span', '', label), el('strong', '', value));
       return block;
     }));
+    chart.dataset.metric = metric;
     unitText.textContent = inRate
       ? '人口1万人あたりの件数が多い順。棒の長さは表示中の最大値との比です。'
       : '掲載施設数が多い順。棒の長さは表示中の最大値との比です。';

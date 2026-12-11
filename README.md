@@ -48,3 +48,7 @@ node --test
 ```
 
 電話番号の照合も行う場合は、`pdftotext` と Python の `pdfplumber` を用意し、`build_catalog.py` に `--with-phones` を追加します。
+
+## デザイン
+
+[evangelion-console-design](https://github.com/TakuroFukamizu/anime-design-skills) を参照。受診先検索は地図を主図に、比較画面は数値と棒グラフを主役にしています。橙は操作とラベル、青は選択と比較。公式ロゴ・キャラクター素材を使用していません。

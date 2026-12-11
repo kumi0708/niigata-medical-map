@@ -45,3 +45,7 @@ node --test
 ```
 
 Use `--with-phones` if you also have `pdftotext` and Python's `pdfplumber` installed.
+
+## Design
+
+The interface draws on [evangelion-console-design](https://github.com/TakuroFukamizu/anime-design-skills): the map is the main panel for search, while large numbers and bars lead the comparison view. Amber is used for controls and labels, and cyan for selection and comparison. No official logos or character assets are used.
